@@ -8,7 +8,7 @@ An offline travel journal: the places you visited, what they cost, and who owes 
 
 | | | |
 |---|---|---|
-| ![Trip overview](assets/previews/preview-1.png) | ![Timeline](assets/previews/preview-2.png) | ![Spending breakdown](assets/previews/preview-3.png) |
+| ![Trip overview](assets/previews/preview-1.png) | ![Places](assets/previews/preview-2.png) | ![Spending breakdown](assets/previews/preview-3.png) |
 | ![Shared balances](assets/previews/preview-4.png) | ![Add a place](assets/previews/preview-5.png) | ![Dark theme](assets/previews/preview-6.png) |
 
 Screenshots show the web build with sample data.
